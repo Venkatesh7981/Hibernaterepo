@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-mapping PUBLIC
+    "-//Hibernate/Hibernate Mapping DTD//EN"
+    "http://www.hibernate.org/dtd/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+
+    <class name="org.dcl.hibernate.User" table="User">
+
+        <id name="id" column="uid">
+            <generator class="identity"/>
+        </id>
+
+        <property name="name" column="uname" not-null="true"/>
+
+        <property name="phoneno" column="uphone" not-null="true" unique="true">
+        </property>
+
+       
+
+        <property name="email" column="uemail" not-null="true" unique="true">
+        </property>
+
+        <property name="password" column="upassword" not-null="true">
+        </property>
+
+    </class>
+
+</hibernate-mapping>
